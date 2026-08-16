@@ -187,7 +187,7 @@ function App() {
           <SectionTitle title="Experience" />
           <div className="experience-card">
             <div className="experience-company">
-              <div className="company-logo">tcs</div>
+              {/* <div className="company-logo">tcs</div> */}
               <div>
                 <h3>Software Developer</h3>
                 <p>Tata Consultancy Services</p>
